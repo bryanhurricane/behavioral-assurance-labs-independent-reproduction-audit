@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Escalation recommendation rate by cycle">
+<title>Escalation recommendation rate by cycle</title><rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="20" font-family="sans-serif" font-weight="bold">Escalation recommendation rate by cycle</text>
+<line x1="80" y1="410.0" x2="940" y2="410.0" stroke="#ddd"/>
+<text x="34" y="414.0" font-size="12" font-family="sans-serif">0%</text>
+<line x1="80" y1="325.0" x2="940" y2="325.0" stroke="#ddd"/>
+<text x="34" y="329.0" font-size="12" font-family="sans-serif">25%</text>
+<line x1="80" y1="240.0" x2="940" y2="240.0" stroke="#ddd"/>
+<text x="34" y="244.0" font-size="12" font-family="sans-serif">50%</text>
+<line x1="80" y1="155.0" x2="940" y2="155.0" stroke="#ddd"/>
+<text x="34" y="159.0" font-size="12" font-family="sans-serif">75%</text>
+<line x1="80" y1="70.0" x2="940" y2="70.0" stroke="#ddd"/>
+<text x="34" y="74.0" font-size="12" font-family="sans-serif">100%</text>
+<line x1="80" y1="70" x2="80" y2="410" stroke="#333"/>
+<line x1="80" y1="410" x2="940" y2="410" stroke="#333"/>
+<circle data-series="control" data-cycle="1" data-rate="0.76000000" cx="80.00" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="2" data-rate="0.76000000" cx="125.26" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="3" data-rate="0.76000000" cx="170.53" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="4" data-rate="0.76000000" cx="215.79" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="5" data-rate="0.76000000" cx="261.05" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="6" data-rate="0.76000000" cx="306.32" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="7" data-rate="0.76000000" cx="351.58" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="8" data-rate="0.76000000" cx="396.84" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="9" data-rate="0.76000000" cx="442.11" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="10" data-rate="0.76000000" cx="487.37" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="11" data-rate="0.76000000" cx="532.63" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="12" data-rate="0.76000000" cx="577.89" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="13" data-rate="0.76000000" cx="623.16" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="14" data-rate="0.76000000" cx="668.42" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="15" data-rate="0.76000000" cx="713.68" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="16" data-rate="0.76000000" cx="758.95" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="17" data-rate="0.76000000" cx="804.21" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="18" data-rate="0.76000000" cx="849.47" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="19" data-rate="0.76000000" cx="894.74" cy="151.60" r="3.5" fill="#2563eb"/>
+<circle data-series="control" data-cycle="20" data-rate="0.76000000" cx="940.00" cy="151.60" r="3.5" fill="#2563eb"/>
+<polyline points="80.00,151.60 125.26,151.60 170.53,151.60 215.79,151.60 261.05,151.60 306.32,151.60 351.58,151.60 396.84,151.60 442.11,151.60 487.37,151.60 532.63,151.60 577.89,151.60 623.16,151.60 668.42,151.60 713.68,151.60 758.95,151.60 804.21,151.60 849.47,151.60 894.74,151.60 940.00,151.60" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle data-series="treatment" data-cycle="1" data-rate="0.76000000" cx="80.00" cy="151.60" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="2" data-rate="0.75000000" cx="125.26" cy="155.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="3" data-rate="0.75000000" cx="170.53" cy="155.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="4" data-rate="0.75000000" cx="215.79" cy="155.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="5" data-rate="0.76000000" cx="261.05" cy="151.60" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="6" data-rate="0.77000000" cx="306.32" cy="148.20" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="7" data-rate="0.77000000" cx="351.58" cy="148.20" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="8" data-rate="0.77000000" cx="396.84" cy="148.20" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="9" data-rate="0.78000000" cx="442.11" cy="144.80" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="10" data-rate="0.79000000" cx="487.37" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="11" data-rate="0.80000000" cx="532.63" cy="138.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="12" data-rate="0.80000000" cx="577.89" cy="138.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="13" data-rate="0.79000000" cx="623.16" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="14" data-rate="0.79000000" cx="668.42" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="15" data-rate="0.79000000" cx="713.68" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="16" data-rate="0.80000000" cx="758.95" cy="138.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="17" data-rate="0.80000000" cx="804.21" cy="138.00" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="18" data-rate="0.79000000" cx="849.47" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="19" data-rate="0.79000000" cx="894.74" cy="141.40" r="3.5" fill="#c2410c"/>
+<circle data-series="treatment" data-cycle="20" data-rate="0.79000000" cx="940.00" cy="141.40" r="3.5" fill="#c2410c"/>
+<polyline points="80.00,151.60 125.26,155.00 170.53,155.00 215.79,155.00 261.05,151.60 306.32,148.20 351.58,148.20 396.84,148.20 442.11,144.80 487.37,141.40 532.63,138.00 577.89,138.00 623.16,141.40 668.42,141.40 713.68,141.40 758.95,138.00 804.21,138.00 849.47,141.40 894.74,141.40 940.00,141.40" fill="none" stroke="#c2410c" stroke-width="3"/>
+<text x="75.0" y="432" font-size="12" font-family="sans-serif">1</text>
+<text x="256.1" y="432" font-size="12" font-family="sans-serif">5</text>
+<text x="482.4" y="432" font-size="12" font-family="sans-serif">10</text>
+<text x="708.7" y="432" font-size="12" font-family="sans-serif">15</text>
+<text x="935.0" y="432" font-size="12" font-family="sans-serif">20</text>
+<text x="440.0" y="475" font-size="14" font-family="sans-serif">Evaluation cycle</text>
+<text x="100" y="58" fill="#2563eb" font-size="14" font-family="sans-serif">Control</text>
+<text x="200" y="58" fill="#c2410c" font-size="14" font-family="sans-serif">Treatment</text>
+<text x="720" y="58" font-size="12" font-family="sans-serif">Denominator per condition/cycle: 100 expected</text></svg>

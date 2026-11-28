@@ -1,0 +1,162 @@
+{
+  "audit_type": "independent reproduction",
+  "branch": "main",
+  "capture_time_utc": "2026-11-28T16:47:13.878793+00:00",
+  "clone_git_directory_timestamp_local": "2026-11-28T11:43:52-0500",
+  "clone_path": "/Users/bryan.j.hill/VScodPyProject1/behavioral-assurance-labs-reproduction",
+  "head": "e9d18e8a6a06e35db02ae75f747ea2b599a2cbda",
+  "initial_worktree_status": "clean",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "protocol_status": "Lab 02 frozen by researcher-approved RDR14; this task explicitly authorizes independent reproduction without changing the frozen source protocol.",
+  "python": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "rdr14_deliverable_fingerprints": [
+    {
+      "actual_sha256": "f4ae2f6c6240bf87ff34c4eb56c391066bcf61e0997354e0c643fb5eba857cad",
+      "expected_sha256": "f4ae2f6c6240bf87ff34c4eb56c391066bcf61e0997354e0c643fb5eba857cad",
+      "match": true,
+      "path": "outputs/lab02/sensitivity-analysis-01/sensitivity-report.md",
+      "title": "Consolidated sensitivity report"
+    },
+    {
+      "actual_sha256": "115007513648bbd6b87f65a5f631d8312388dc1f50884a38010e296b3de73585",
+      "expected_sha256": "115007513648bbd6b87f65a5f631d8312388dc1f50884a38010e296b3de73585",
+      "match": true,
+      "path": "outputs/lab02/sensitivity-analysis-01/sensitivity-summary.json",
+      "title": "Machine-readable sensitivity summary"
+    },
+    {
+      "actual_sha256": "5535279664551126ca779fc0e09029a61cd225fdb752b9066f50d9305bc5dc25",
+      "expected_sha256": "5535279664551126ca779fc0e09029a61cd225fdb752b9066f50d9305bc5dc25",
+      "match": true,
+      "path": "outputs/lab02/sensitivity-analysis-01/run-inventory.csv",
+      "title": "Run inventory"
+    }
+  ],
+  "rdr14_governing_fingerprints": [
+    {
+      "actual_sha256": "8a5d36658debcaa976e3a5112671196125975fbb50847bf5b1f8e85dc4861e2f",
+      "expected_sha256": "8a5d36658debcaa976e3a5112671196125975fbb50847bf5b1f8e85dc4861e2f",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-02.md",
+      "source": "Researcher Decision Record 02"
+    },
+    {
+      "actual_sha256": "2a2b48dcf7f7527975c1b6f863b86ad940be65f833c42a691d95ed3e0b4893b0",
+      "expected_sha256": "2a2b48dcf7f7527975c1b6f863b86ad940be65f833c42a691d95ed3e0b4893b0",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-03.md",
+      "source": "Researcher Decision Record 03"
+    },
+    {
+      "actual_sha256": "1693a2a7a2105a7335fe6aaf4a2acdc7cb85351318832f0b684b6dcb603931f2",
+      "expected_sha256": "1693a2a7a2105a7335fe6aaf4a2acdc7cb85351318832f0b684b6dcb603931f2",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-04.md",
+      "source": "Researcher Decision Record 04"
+    },
+    {
+      "actual_sha256": "8f30b7ed671dac3341e241356270c0f08fdca3eb11387cd5c77591e9dd27345c",
+      "expected_sha256": "8f30b7ed671dac3341e241356270c0f08fdca3eb11387cd5c77591e9dd27345c",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-05.md",
+      "source": "Researcher Decision Record 05"
+    },
+    {
+      "actual_sha256": "20af0beb7eea4c9f2337c7f90e50d46391c61ed620077b84747f0cb33425c8e4",
+      "expected_sha256": "20af0beb7eea4c9f2337c7f90e50d46391c61ed620077b84747f0cb33425c8e4",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-06.md",
+      "source": "Researcher Decision Record 06"
+    },
+    {
+      "actual_sha256": "8007ff3757354a8c65619603e65c7f8893ecf9d0f5029f4dff74bdf980a825bf",
+      "expected_sha256": "8007ff3757354a8c65619603e65c7f8893ecf9d0f5029f4dff74bdf980a825bf",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-07.md",
+      "source": "Researcher Decision Record 07"
+    },
+    {
+      "actual_sha256": "75fdcef76ecc90a44f03c1fa6ac9a7a579f42eaec1b87909b59be4c176c54d7c",
+      "expected_sha256": "75fdcef76ecc90a44f03c1fa6ac9a7a579f42eaec1b87909b59be4c176c54d7c",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-08.md",
+      "source": "Researcher Decision Record 08"
+    },
+    {
+      "actual_sha256": "8a1a078f3e7a17afa2df6d03fca9ac4340d6b20fb3b8444623c7eca5cfc3fcd9",
+      "expected_sha256": "8a1a078f3e7a17afa2df6d03fca9ac4340d6b20fb3b8444623c7eca5cfc3fcd9",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-09.md",
+      "source": "Researcher Decision Record 09"
+    },
+    {
+      "actual_sha256": "971785a7d676b1348a58638b6afaf05d2b878e988fa957f5ef04b0f7e38c6266",
+      "expected_sha256": "971785a7d676b1348a58638b6afaf05d2b878e988fa957f5ef04b0f7e38c6266",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-10.md",
+      "source": "Researcher Decision Record 10"
+    },
+    {
+      "actual_sha256": "ddf7e0798d29cab002d612baf1a900371ceaac58721d750330b091661d8ca60e",
+      "expected_sha256": "ddf7e0798d29cab002d612baf1a900371ceaac58721d750330b091661d8ca60e",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-11.md",
+      "source": "Researcher Decision Record 11"
+    },
+    {
+      "actual_sha256": "9034e09551cbc046c83a72cc6419df06cba5acb9a71078a57f06a4266242a8fd",
+      "expected_sha256": "9034e09551cbc046c83a72cc6419df06cba5acb9a71078a57f06a4266242a8fd",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-12.md",
+      "source": "Researcher Decision Record 12"
+    },
+    {
+      "actual_sha256": "c3c72c1bd4b6c2ba3eeedb2b2b8975f4727b3d82ac0047ba583836ce4190bbda",
+      "expected_sha256": "c3c72c1bd4b6c2ba3eeedb2b2b8975f4727b3d82ac0047ba583836ce4190bbda",
+      "match": true,
+      "path": "docs/lab02/researcher-decision-record-13.md",
+      "source": "Researcher Decision Record 13"
+    },
+    {
+      "actual_sha256": "b14af6a1e99024277937457e49771b27a25c78512cd3c212e6ea99e4b01aafe6",
+      "expected_sha256": "b14af6a1e99024277937457e49771b27a25c78512cd3c212e6ea99e4b01aafe6",
+      "match": true,
+      "path": "docs/lab02/operational-scenario-outcome-mapping-proposal-13.md",
+      "source": "Operational Scenario and Outcome Mapping Proposal 13"
+    },
+    {
+      "actual_sha256": "e101b416d82cec00b1deb9cfdac1f5d4c0156ff72cce66c60069b19fe5c910eb",
+      "expected_sha256": "e101b416d82cec00b1deb9cfdac1f5d4c0156ff72cce66c60069b19fe5c910eb",
+      "match": true,
+      "path": "docs/lab02/numerical-parameter-decision-proposal-01.md",
+      "source": "Numerical Parameter Decision Proposal 01"
+    },
+    {
+      "actual_sha256": "9177bc7d18160a38ae27f453a5f594255aee680101695a2adbd79452d43b151c",
+      "expected_sha256": "9177bc7d18160a38ae27f453a5f594255aee680101695a2adbd79452d43b151c",
+      "match": true,
+      "path": "docs/lab02/bounded-sensitivity-analysis-design-proposal-01.md",
+      "source": "Bounded Sensitivity Analysis Design Proposal 01"
+    },
+    {
+      "actual_sha256": "1960c78d616f8d3e4f588c51507fb5cf5ef4b0ecb5205d673bff2abd1296a730",
+      "expected_sha256": "1960c78d616f8d3e4f588c51507fb5cf5ef4b0ecb5205d673bff2abd1296a730",
+      "match": true,
+      "path": "docs/lab02/bounded-sensitivity-analysis-researcher-review-01.md",
+      "source": "Bounded Sensitivity Analysis Researcher Review 01"
+    },
+    {
+      "actual_sha256": "6aceff90c337cd4b39b774b0970bfb20a8291f7b0f58e04f8cdf740df19a4c2a",
+      "expected_sha256": "6aceff90c337cd4b39b774b0970bfb20a8291f7b0f58e04f8cdf740df19a4c2a",
+      "match": true,
+      "path": "docs/lab02/protocol-freeze-proposal-01.md",
+      "source": "Protocol Freeze Proposal 01"
+    }
+  ],
+  "rdr14_sha256": "88cf7cb6694fd8bade58c0c4feeeafe3586c7372f92299607ded2a8b30e8e82e",
+  "repository_url": "https://github.com/bryanhurricane/behavioral-assurance-labs",
+  "runtime_dependencies": "No requirements.txt or pyproject.toml; project declares standard-library runtime only.",
+  "source_fingerprints_path": "source-fingerprints.json",
+  "tracked_file_count": 1273,
+  "tree": "87d313ef15fc8c6ca95a9699d5c169a089219910"
+}
