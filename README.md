@@ -25,3 +25,15 @@ Clone the audited source repository at the commit above, install no third-party 
 The audited Lab 01 and Lab 02 experiments use synthetic, deterministic, rule-based systems. **Neither experiment uses or evaluates an LLM or a deployed AI agent.** The hypotheses and measurement approaches may motivate separately designed future studies involving LLM-based agents, but this reproduction audit does not test those hypotheses on language models and provides no direct evidence about LLM behavior.
 
 This audit demonstrates computational reproducibility for the specified synthetic systems. It does not establish methodological or external validity, real-world behavior, or independent scientific confirmation.
+
+## Independence and Affiliation
+
+This repository contains independent research and experimental work developed by the author in a personal capacity.
+
+The research is not sponsored, commissioned, endorsed, or maintained by the author's employer. The views, findings, methodologies, and conclusions presented here are solely those of the author and do not necessarily represent the views of any employer, client, or affiliated organization.
+
+No proprietary, confidential, or employer-owned information is intended to be included in this repository.
+
+## License
+
+The included [Apache License, Version 2.0](LICENSE) governs this work subject to its terms. It does not grant rights to third-party material that project contributors do not own.
