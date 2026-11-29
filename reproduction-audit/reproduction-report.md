@@ -7,7 +7,7 @@ This establishes computational reproducibility of the published synthetic runs o
 ## 1. Reproduction baseline
 
 - Repository: `https://github.com/bryanhurricane/behavioral-assurance-labs` (private repository).
-- Clone: `/Users/bryan.j.hill/VScodPyProject1/behavioral-assurance-labs-reproduction`; clone directory timestamp: `2026-11-28T11:43:52-0500`.
+- Clone: `<local clone path>`; clone directory timestamp: `2026-11-28T11:43:52-0500`.
 - Branch / commit / tree: `main` / `e9d18e8a6a06e35db02ae75f747ea2b599a2cbda` / `87d313ef15fc8c6ca95a9699d5c169a089219910`.
 - Initial clone worktree: **clean**; tracked files: 1273.
 - Python: `3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]`.
