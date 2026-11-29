@@ -22,4 +22,6 @@ The report distinguishes exact artifact matches from semantic matches after norm
 
 Clone the audited source repository at the commit above, install no third-party packages, and follow the commands and output paths recorded in the audit report. The retained evidence can be independently checked with the validators in the audited source repository. The 100 Lab 01 seeds and 11 Lab 02 configurations were run in this audit; no protocol changes were made.
 
+The audited Lab 01 and Lab 02 experiments use synthetic, deterministic, rule-based systems. **Neither experiment uses or evaluates an LLM or a deployed AI agent.** The hypotheses and measurement approaches may motivate separately designed future studies involving LLM-based agents, but this reproduction audit does not test those hypotheses on language models and provides no direct evidence about LLM behavior.
+
 This audit demonstrates computational reproducibility for the specified synthetic systems. It does not establish methodological or external validity, real-world behavior, or independent scientific confirmation.
